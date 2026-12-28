@@ -17,7 +17,7 @@
         -webkit-font-smoothing: antialiased;
       }
       .glass {
-        background: rgba(244, 246, 245, 0.86);
+        background: rgba(244, 246, 245, 0.88);
         backdrop-filter: blur(14px);
         -webkit-backdrop-filter: blur(14px);
         border-bottom: 1px solid rgba(15, 23, 42, 0.08);
@@ -30,11 +30,11 @@
       class="fixed inset-0 -z-10 overflow-hidden pointer-events-none"
     >
       <img
-        src="../assets/aura.jpg"
+        src="../assets/fleet.jpg"
         alt=""
-        class="w-full h-full object-cover scale-110 blur-3xl opacity-35"
+        class="w-full h-full object-cover scale-110 blur-3xl opacity-45"
       />
-      <div class="absolute inset-0 bg-white/55"></div>
+      <div class="absolute inset-0 bg-[#F4F6F5]/85"></div>
     </div>
 
     <header class="glass sticky top-0 z-40">
@@ -53,7 +53,7 @@
       </div>
     </header>
 
-    <main class="max-w-4xl mx-auto px-5 pt-12 pb-20 sm:pt-20 sm:pb-24">
+    <main class="relative z-10 max-w-4xl mx-auto px-5 pt-12 pb-20 sm:pt-20 sm:pb-24">
       <section class="mb-14 sm:mb-16 max-w-2xl">
         <p
           class="text-[11px] font-bold text-[#0F766E] uppercase tracking-[0.16em] mb-3"
@@ -100,7 +100,7 @@
       >
         <article
           data-tier="suv"
-          class="fleet-card bg-white border border-black/10 rounded-2xl p-5 flex flex-col justify-between"
+          class="fleet-card bg-white/95 border border-black/10 rounded-2xl p-5 flex flex-col justify-between"
         >
           <div>
             <div
@@ -139,7 +139,7 @@
 
         <article
           data-tier="sedan"
-          class="fleet-card bg-white border border-black/10 rounded-2xl p-5 flex flex-col justify-between"
+          class="fleet-card bg-white/95 border border-black/10 rounded-2xl p-5 flex flex-col justify-between"
         >
           <div>
             <div
@@ -178,7 +178,7 @@
 
         <article
           data-tier="suv"
-          class="fleet-card bg-white border border-black/10 rounded-2xl p-5 flex flex-col justify-between"
+          class="fleet-card bg-white/95 border border-black/10 rounded-2xl p-5 flex flex-col justify-between"
         >
           <div>
             <div
@@ -218,12 +218,12 @@
     </main>
 
     <footer
-      class="border-t border-black/10 py-8 px-5 max-w-4xl mx-auto text-center"
+      class="relative z-10 border-t border-black/10 py-8 px-5 max-w-4xl mx-auto text-center"
     >
       <p
-        class="text-[10px] font-semibold text-slate-400 uppercase tracking-[0.2em]"
+        class="text-[10px] font-semibold text-slate-500 uppercase tracking-[0.2em]"
       >
-        Concept demo by Merah Digital • Sample layout only.
+        Concept demo by Merah Foundry • Sample layout only.
       </p>
     </footer>
 
