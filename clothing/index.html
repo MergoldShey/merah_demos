@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Atelier Line • Men &amp; Women Lookbook</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .glass {
+        background: rgba(243, 241, 236, 0.88);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid rgba(51, 65, 85, 0.1);
+      }
+    </style>
+  </head>
+  <body class="bg-[#F3F1EC] text-slate-900 overflow-x-hidden">
+    <div
+      aria-hidden="true"
+      class="fixed inset-0 -z-10 overflow-hidden pointer-events-none"
+    >
+      <img
+        src="../assets/clothing.jpg"
+        alt=""
+        class="w-full h-full object-cover scale-110 blur-3xl opacity-45"
+      />
+      <div class="absolute inset-0 bg-[#F3F1EC]/80"></div>
+    </div>
+
+    <header class="glass sticky top-0 z-40">
+      <div
+        class="max-w-4xl mx-auto px-5 py-4 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-2.5">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#334155]"></span>
+          <span class="text-sm font-bold tracking-tight">Atelier Line</span>
+        </div>
+        <a
+          href="https://wa.me/2348000000000?text=Hi%20Atelier%20Line,%20I%20want%20sizing%20help."
+          class="text-xs font-semibold text-slate-900 hover:text-[#334155] transition whitespace-nowrap"
+          >Size &amp; order →</a
+        >
+      </div>
+    </header>
+
+    <main
+      class="relative z-10 max-w-4xl mx-auto px-5 pt-12 pb-20 sm:pt-20 sm:pb-24"
+    >
+      <section class="mb-14 sm:mb-16 max-w-xl">
+        <p
+          class="text-[11px] font-bold text-[#334155] uppercase tracking-[0.16em] mb-3"
+        >
+          Men &amp; women wardrobe
+        </p>
+        <h1
+          class="text-3xl sm:text-5xl font-bold tracking-tight leading-[1.1] mb-5"
+        >
+          Tailored staples for both racks.
+        </h1>
+        <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-7">
+          One catalog combining menswear and womenswear essentials with clean
+          measurements and WhatsApp reservation.
+        </p>
+        <div class="flex flex-wrap gap-2">
+          <button
+            type="button"
+            data-dept="all"
+            class="dept-btn px-4 py-2 rounded-full text-xs font-semibold bg-[#334155] text-white"
+          >
+            All pieces
+          </button>
+          <button
+            type="button"
+            data-dept="men"
+            class="dept-btn px-4 py-2 rounded-full text-xs font-semibold bg-white/85 border border-black/10 text-slate-700 hover:bg-white"
+          >
+            Men
+          </button>
+          <button
+            type="button"
+            data-dept="women"
+            class="dept-btn px-4 py-2 rounded-full text-xs font-semibold bg-white/85 border border-black/10 text-slate-700 hover:bg-white"
+          >
+            Women
+          </button>
+        </div>
+      </section>
+
+      <section
+        class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-14"
+        id="clothGrid"
+      >
+        <article
+          data-dept="men"
+          class="cloth-card bg-white/95 border border-black/10 rounded-2xl overflow-hidden flex flex-col justify-between"
+        >
+          <div>
+            <img
+              src="../assets/clothing.jpg"
+              alt="Linen structured blazer"
+              class="w-full h-auto block object-contain"
+            />
+            <div class="p-5 pb-0">
+              <div
+                class="flex items-center justify-between text-[10px] font-bold uppercase tracking-widest text-[#334155] mb-2"
+              >
+                <span>Men</span><span>S – XXL</span>
+              </div>
+              <h2 class="text-base font-bold mb-1">Sand Linen Blazer</h2>
+              <p class="text-xs text-slate-600 mb-4">
+                Unlined shoulder, horn buttons, relaxed cut.
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex items-center justify-between mx-5 mb-5 pt-3 border-t border-black/10"
+          >
+            <span class="text-sm font-bold">₦52,000</span>
+            <a
+              href="https://wa.me/2348000000000?text=Hi%20Atelier%20Line,%20interested%20in%20Sand%20Linen%20Blazer."
+              class="text-xs font-semibold text-[#334155] hover:underline"
+              >Reserve →</a
+            >
+          </div>
+        </article>
+
+        <article
+          data-dept="women"
+          class="cloth-card bg-white/95 border border-black/10 rounded-2xl overflow-hidden flex flex-col justify-between"
+        >
+          <div>
+            <img
+              src="../assets/clothing.jpg"
+              alt="Belted midi linen dress"
+              class="w-full h-auto block object-contain"
+            />
+            <div class="p-5 pb-0">
+              <div
+                class="flex items-center justify-between text-[10px] font-bold uppercase tracking-widest text-[#334155] mb-2"
+              >
+                <span>Women</span><span>XS – XL</span>
+              </div>
+              <h2 class="text-base font-bold mb-1">Belted Midi Dress</h2>
+              <p class="text-xs text-slate-600 mb-4">
+                Breathable weave with tie waist and side pockets.
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex items-center justify-between mx-5 mb-5 pt-3 border-t border-black/10"
+          >
+            <span class="text-sm font-bold">₦44,500</span>
+            <a
+              href="https://wa.me/2348000000000?text=Hi%20Atelier%20Line,%20interested%20in%20Belted%20Midi%20Dress."
+              class="text-xs font-semibold text-[#334155] hover:underline"
+              >Reserve →</a
+            >
+          </div>
+        </article>
+
+        <article
+          data-dept="men"
+          class="cloth-card bg-white/95 border border-black/10 rounded-2xl overflow-hidden flex flex-col justify-between"
+        >
+          <div>
+            <img
+              src="../assets/clothing.jpg"
+              alt="Pleated trouser set"
+              class="w-full h-auto block object-contain"
+            />
+            <div class="p-5 pb-0">
+              <div
+                class="flex items-center justify-between text-[10px] font-bold uppercase tracking-widest text-[#334155] mb-2"
+              >
+                <span>Men &amp; Women</span><span>28 – 40</span>
+              </div>
+              <h2 class="text-base font-bold mb-1">Pleated Trouser</h2>
+              <p class="text-xs text-slate-600 mb-4">
+                Single-pleat front with clean drape for work or travel.
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex items-center justify-between mx-5 mb-5 pt-3 border-t border-black/10"
+          >
+            <span class="text-sm font-bold">₦31,000</span>
+            <a
+              href="https://wa.me/2348000000000?text=Hi%20Atelier%20Line,%20interested%20in%20Pleated%20Trouser."
+              class="text-xs font-semibold text-[#334155] hover:underline"
+              >Reserve →</a
+            >
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer
+      class="relative z-10 border-t border-black/10 py-8 px-5 max-w-4xl mx-auto text-center"
+    >
+      <p
+        class="text-[10px] font-semibold text-slate-500 uppercase tracking-[0.2em]"
+      >
+        Concept demo by Merah Foundry • Sample layout only.
+      </p>
+    </footer>
+
+    <script>
+      const deptBtns = document.querySelectorAll(".dept-btn");
+      const clothCards = document.querySelectorAll(".cloth-card");
+      deptBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const dept = btn.dataset.dept;
+          deptBtns.forEach((b) => {
+            b.className =
+              "dept-btn px-4 py-2 rounded-full text-xs font-semibold bg-white/85 border border-black/10 text-slate-700 hover:bg-white";
+          });
+          btn.className =
+            "dept-btn px-4 py-2 rounded-full text-xs font-semibold bg-[#334155] text-white";
+          clothCards.forEach((card) => {
+            const match =
+              dept === "all" ||
+              card.dataset.dept === dept ||
+              card.textContent.includes("Men & Women");
+            card.classList.toggle("hidden", !match);
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
