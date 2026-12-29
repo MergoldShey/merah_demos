@@ -27,22 +27,9 @@
         overflow: hidden;
         border-radius: 18px;
       }
-      .studio-card::after {
-        content: "";
-        position: absolute;
-        inset: 0;
-        background-image: radial-gradient(
-          rgba(62, 39, 35, 0.06) 1px,
-          transparent 0
-        );
-        background-size: 16px 16px;
-        opacity: 0.35;
-        pointer-events: none;
-      }
     </style>
   </head>
   <body class="bg-[#FAF9F6] text-[#3E2723] overflow-x-hidden">
-    <!-- Single blurred background image + light scrim so foreground text stays sharp -->
     <div
       aria-hidden="true"
       class="fixed inset-0 -z-10 overflow-hidden pointer-events-none"
@@ -71,7 +58,9 @@
       </div>
     </header>
 
-    <main class="relative z-10 max-w-4xl mx-auto px-5 pt-12 pb-20 sm:pt-20 sm:pb-24">
+    <main
+      class="relative z-10 max-w-4xl mx-auto px-5 pt-12 pb-20 sm:pt-20 sm:pb-24"
+    >
       <section class="mb-16 sm:mb-24 max-w-xl">
         <div class="inline-flex items-center gap-2 mb-4">
           <span class="w-1.5 h-3.5 bg-[#B45309] rounded-full"></span>
@@ -122,33 +111,28 @@
         </div>
 
         <div class="grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6">
-          <!-- Item 1 -->
           <article class="group">
             <div
-              class="studio-card h-44 sm:h-52 bg-gradient-to-b from-[#F4EDE4] to-[#E6D5C3] border border-[#3E2723]/5 mb-3.5 flex flex-col items-center justify-between p-4"
+              class="studio-card h-44 sm:h-52 bg-[#F4EDE4] border border-[#3E2723]/5 mb-3.5"
             >
+              <img
+                src="../assets/aura/face-serum.jpg"
+                alt="Face serum"
+                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-300"
+              />
               <div
-                class="w-full flex justify-between text-[9px] font-bold uppercase tracking-[0.18em] text-[#3E2723]/55 relative z-10"
+                class="relative z-10 h-full flex flex-col justify-between p-4 bg-gradient-to-t from-[#3E2723]/70 via-transparent to-[#FAF9F6]/75"
               >
-                <span>No. 01</span><span>30ml</span>
-              </div>
-              <div
-                class="relative z-10 w-12 h-24 rounded-t-md rounded-b-xl bg-[#3E2723]/90 shadow-lg flex flex-col items-center justify-center px-1.5 text-center group-hover:-translate-y-1 transition"
-              >
-                <div class="w-4 h-3 bg-[#B45309] -mt-9 mb-3 rounded-t-sm"></div>
-                <span
-                  class="text-[8px] tracking-[0.2em] uppercase text-[#FAF9F6]/70"
-                  >Aura</span
+                <div
+                  class="w-full flex justify-between text-[9px] font-bold uppercase tracking-[0.18em] text-[#3E2723]"
                 >
+                  <span>No. 01</span><span>30ml</span>
+                </div>
                 <span
-                  class="text-[9px] font-semibold text-[#FAF9F6] mt-0.5 leading-tight"
-                  >Serum</span
+                  class="text-[9px] font-semibold uppercase tracking-[0.14em] text-white"
+                  >Night repair</span
                 >
               </div>
-              <span
-                class="relative z-10 text-[9px] font-semibold uppercase tracking-[0.14em] text-[#B45309]"
-                >Night repair</span
-              >
             </div>
             <div class="flex items-baseline justify-between gap-2 mb-0.5">
               <h3 class="text-sm font-bold">Face serum</h3>
@@ -166,33 +150,28 @@
             >
           </article>
 
-          <!-- Item 2 -->
           <article class="group">
             <div
-              class="studio-card h-44 sm:h-52 bg-gradient-to-b from-[#F5ECE0] to-[#DEC7AE] border border-[#3E2723]/5 mb-3.5 flex flex-col items-center justify-between p-4"
+              class="studio-card h-44 sm:h-52 bg-[#F5ECE0] border border-[#3E2723]/5 mb-3.5"
             >
+              <img
+                src="../assets/aura/body-oil.jpg"
+                alt="Body oil"
+                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-300"
+              />
               <div
-                class="w-full flex justify-between text-[9px] font-bold uppercase tracking-[0.18em] text-[#3E2723]/55 relative z-10"
+                class="relative z-10 h-full flex flex-col justify-between p-4 bg-gradient-to-t from-[#3E2723]/70 via-transparent to-[#FAF9F6]/75"
               >
-                <span>No. 02</span><span>100ml</span>
-              </div>
-              <div
-                class="relative z-10 w-14 h-24 rounded-t-xl rounded-b-xl bg-[#B45309]/90 shadow-lg flex flex-col items-center justify-center px-1.5 text-center group-hover:-translate-y-1 transition"
-              >
-                <div class="w-5 h-3 bg-[#3E2723] -mt-9 mb-3 rounded-t-sm"></div>
-                <span
-                  class="text-[8px] tracking-[0.2em] uppercase text-white/75"
-                  >Aura</span
+                <div
+                  class="w-full flex justify-between text-[9px] font-bold uppercase tracking-[0.18em] text-[#3E2723]"
                 >
+                  <span>No. 02</span><span>100ml</span>
+                </div>
                 <span
-                  class="text-[9px] font-semibold text-white mt-0.5 leading-tight"
-                  >Body Oil</span
+                  class="text-[9px] font-semibold uppercase tracking-[0.14em] text-white"
+                  >Shea blend</span
                 >
               </div>
-              <span
-                class="relative z-10 text-[9px] font-semibold uppercase tracking-[0.14em] text-[#3E2723]/75"
-                >Shea blend</span
-              >
             </div>
             <div class="flex items-baseline justify-between gap-2 mb-0.5">
               <h3 class="text-sm font-bold">Body oil</h3>
@@ -210,35 +189,28 @@
             >
           </article>
 
-          <!-- Item 3 -->
           <article class="group">
             <div
-              class="studio-card h-44 sm:h-52 bg-gradient-to-b from-[#EFECE6] to-[#DDD5C7] border border-[#3E2723]/5 mb-3.5 flex flex-col items-center justify-between p-4"
+              class="studio-card h-44 sm:h-52 bg-[#EFECE6] border border-[#3E2723]/5 mb-3.5"
             >
+              <img
+                src="../assets/aura/cleansing_balm.jpg"
+                alt="Cleansing balm"
+                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-300"
+              />
               <div
-                class="w-full flex justify-between text-[9px] font-bold uppercase tracking-[0.18em] text-[#3E2723]/55 relative z-10"
-              >
-                <span>No. 03</span><span>60ml</span>
-              </div>
-              <div
-                class="relative z-10 w-16 h-16 rounded-xl bg-white shadow-md border border-[#3E2723]/10 flex flex-col items-center justify-center px-1.5 text-center group-hover:-translate-y-1 transition mt-4"
+                class="relative z-10 h-full flex flex-col justify-between p-4 bg-gradient-to-t from-[#3E2723]/70 via-transparent to-[#FAF9F6]/75"
               >
                 <div
-                  class="w-16 h-3 bg-[#3E2723] -mt-5 mb-2 rounded-t-md"
-                ></div>
-                <span
-                  class="text-[8px] tracking-[0.2em] uppercase text-[#B45309]"
-                  >Aura</span
+                  class="w-full flex justify-between text-[9px] font-bold uppercase tracking-[0.18em] text-[#3E2723]"
                 >
+                  <span>No. 03</span><span>60ml</span>
+                </div>
                 <span
-                  class="text-[9px] font-bold text-[#3E2723] mt-0.5 leading-tight"
-                  >Balm</span
+                  class="text-[9px] font-semibold uppercase tracking-[0.14em] text-white"
+                  >Fragrance-free</span
                 >
               </div>
-              <span
-                class="relative z-10 text-[9px] font-semibold uppercase tracking-[0.14em] text-[#3E2723]/75"
-                >Fragrance-free</span
-              >
             </div>
             <div class="flex items-baseline justify-between gap-2 mb-0.5">
               <h3 class="text-sm font-bold">Cleansing balm</h3>
@@ -254,33 +226,28 @@
             >
           </article>
 
-          <!-- Item 4 -->
           <article class="group">
             <div
-              class="studio-card h-44 sm:h-52 bg-gradient-to-b from-[#F7F3EE] to-[#E5DBD0] border border-[#3E2723]/5 mb-3.5 flex flex-col items-center justify-between p-4"
+              class="studio-card h-44 sm:h-52 bg-[#F7F3EE] border border-[#3E2723]/5 mb-3.5"
             >
+              <img
+                src="../assets/aura/moisturiser.jpg"
+                alt="Moisturiser"
+                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-300"
+              />
               <div
-                class="w-full flex justify-between text-[9px] font-bold uppercase tracking-[0.18em] text-[#3E2723]/55 relative z-10"
+                class="relative z-10 h-full flex flex-col justify-between p-4 bg-gradient-to-t from-[#3E2723]/70 via-transparent to-[#FAF9F6]/75"
               >
-                <span>No. 04</span><span>50ml</span>
-              </div>
-              <div
-                class="relative z-10 w-14 h-20 rounded-xl bg-[#FAF9F6] shadow-md border border-[#3E2723]/15 flex flex-col items-center justify-center px-1.5 text-center group-hover:-translate-y-1 transition mt-2"
-              >
-                <div class="w-6 h-3 bg-[#B45309] -mt-7 mb-2 rounded-t-sm"></div>
-                <span
-                  class="text-[8px] tracking-[0.2em] uppercase text-[#3E2723]/65"
-                  >Aura</span
+                <div
+                  class="w-full flex justify-between text-[9px] font-bold uppercase tracking-[0.18em] text-[#3E2723]"
                 >
+                  <span>No. 04</span><span>50ml</span>
+                </div>
                 <span
-                  class="text-[9px] font-bold text-[#3E2723] mt-0.5 leading-tight"
-                  >Cream</span
+                  class="text-[9px] font-semibold uppercase tracking-[0.14em] text-white"
+                  >Daily barrier</span
                 >
               </div>
-              <span
-                class="relative z-10 text-[9px] font-semibold uppercase tracking-[0.14em] text-[#B45309]"
-                >Daily barrier</span
-              >
             </div>
             <div class="flex items-baseline justify-between gap-2 mb-0.5">
               <h3 class="text-sm font-bold">Moisturiser</h3>
@@ -296,31 +263,28 @@
             >
           </article>
 
-          <!-- Item 5 -->
           <article class="group">
             <div
-              class="studio-card h-44 sm:h-52 bg-gradient-to-b from-[#F2EAE0] to-[#DFCEBA] border border-[#3E2723]/5 mb-3.5 flex flex-col items-center justify-between p-4"
+              class="studio-card h-44 sm:h-52 bg-[#F2EAE0] border border-[#3E2723]/5 mb-3.5"
             >
+              <img
+                src="../assets/aura/eye-cream.jpg"
+                alt="Eye cream"
+                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-300"
+              />
               <div
-                class="w-full flex justify-between text-[9px] font-bold uppercase tracking-[0.18em] text-[#3E2723]/55 relative z-10"
+                class="relative z-10 h-full flex flex-col justify-between p-4 bg-gradient-to-t from-[#3E2723]/70 via-transparent to-[#FAF9F6]/75"
               >
-                <span>No. 05</span><span>15ml</span>
-              </div>
-              <div
-                class="relative z-10 w-10 h-22 py-5 rounded-t-sm rounded-b-xl bg-[#3E2723] shadow-lg flex flex-col items-center justify-center px-1 text-center group-hover:-translate-y-1 transition"
-              >
+                <div
+                  class="w-full flex justify-between text-[9px] font-bold uppercase tracking-[0.18em] text-[#3E2723]"
+                >
+                  <span>No. 05</span><span>15ml</span>
+                </div>
                 <span
-                  class="text-[7px] tracking-[0.18em] uppercase text-[#FAF9F6]/70"
-                  >Aura</span
-                >
-                <span class="text-[8px] font-semibold text-[#FAF9F6] mt-0.5"
-                  >Eye</span
+                  class="text-[9px] font-semibold uppercase tracking-[0.14em] text-white"
+                  >Brightening</span
                 >
               </div>
-              <span
-                class="relative z-10 text-[9px] font-semibold uppercase tracking-[0.14em] text-[#3E2723]/75"
-                >Brightening</span
-              >
             </div>
             <div class="flex items-baseline justify-between gap-2 mb-0.5">
               <h3 class="text-sm font-bold">Eye cream</h3>
@@ -338,28 +302,28 @@
             >
           </article>
 
-          <!-- Item 6 -->
           <article class="group">
             <div
-              class="studio-card h-44 sm:h-52 bg-gradient-to-b from-[#F5E7DD] to-[#E4C9B8] border border-[#3E2723]/5 mb-3.5 flex flex-col items-center justify-between p-4"
+              class="studio-card h-44 sm:h-52 bg-[#F5E7DD] border border-[#3E2723]/5 mb-3.5"
             >
+              <img
+                src="../assets/aura/lip-treatment.jpg"
+                alt="Lip treatment"
+                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-300"
+              />
               <div
-                class="w-full flex justify-between text-[9px] font-bold uppercase tracking-[0.18em] text-[#3E2723]/55 relative z-10"
+                class="relative z-10 h-full flex flex-col justify-between p-4 bg-gradient-to-t from-[#3E2723]/70 via-transparent to-[#FAF9F6]/75"
               >
-                <span>No. 06</span><span>10ml</span>
-              </div>
-              <div
-                class="relative z-10 w-10 py-6 rounded-full bg-[#B45309] shadow-lg flex flex-col items-center justify-center text-center group-hover:-translate-y-1 transition"
-              >
+                <div
+                  class="w-full flex justify-between text-[9px] font-bold uppercase tracking-[0.18em] text-[#3E2723]"
+                >
+                  <span>No. 06</span><span>10ml</span>
+                </div>
                 <span
-                  class="text-[7px] tracking-[0.18em] uppercase text-white/80 -rotate-90"
-                  >Aura Lip</span
+                  class="text-[9px] font-semibold uppercase tracking-[0.14em] text-white"
+                  >Unscented</span
                 >
               </div>
-              <span
-                class="relative z-10 text-[9px] font-semibold uppercase tracking-[0.14em] text-[#3E2723]/75"
-                >Unscented</span
-              >
             </div>
             <div class="flex items-baseline justify-between gap-2 mb-0.5">
               <h3 class="text-sm font-bold">Lip treatment</h3>

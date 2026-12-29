@@ -80,7 +80,9 @@
       </div>
     </header>
 
-    <main class="relative z-10 max-w-4xl mx-auto px-5 pt-12 pb-20 sm:pt-20 sm:pb-24">
+    <main
+      class="relative z-10 max-w-4xl mx-auto px-5 pt-12 pb-20 sm:pt-20 sm:pb-24"
+    >
       <section class="mb-16 sm:mb-20 max-w-2xl">
         <span
           class="inline-block panel px-3 py-1 rounded-full text-[10px] font-bold text-[#F97316] uppercase tracking-[0.16em] mb-5"
@@ -212,60 +214,85 @@
           Passes
         </h2>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div class="panel rounded-2xl p-6 flex flex-col justify-between">
+          <div
+            class="panel rounded-2xl overflow-hidden flex flex-col justify-between"
+          >
             <div>
-              <div class="flex justify-between items-start mb-2">
-                <h3 class="text-sm font-bold">Early Bird</h3>
-                <span class="text-[#F97316] text-sm font-bold">₦8,000</span>
+              <img
+                src="../assets/pulse/early_bird.jpg"
+                alt="Early Bird pass lounge"
+                class="w-full h-32 object-cover"
+              />
+              <div class="p-6 pb-0">
+                <div class="flex justify-between items-start mb-2">
+                  <h3 class="text-sm font-bold">Early Bird</h3>
+                  <span class="text-[#F97316] text-sm font-bold">₦8,000</span>
+                </div>
+                <p class="text-xs text-white/65 mb-6 leading-relaxed">
+                  Entry and welcome drink. Limited allocation.
+                </p>
               </div>
-              <p class="text-xs text-white/65 mb-6 leading-relaxed">
-                Entry and welcome drink. Limited allocation.
-              </p>
             </div>
             <button
               type="button"
               onclick="selectPass('Early Bird — ₦8,000')"
-              class="text-left text-[11px] font-bold text-[#F97316] uppercase tracking-wider hover:underline"
+              class="text-left mx-6 mb-6 text-[11px] font-bold text-[#F97316] uppercase tracking-wider hover:underline"
             >
               Select pass →
             </button>
           </div>
 
           <div
-            class="rounded-2xl p-6 bg-[#0B1120]/90 border border-[#F97316]/60 flex flex-col justify-between"
+            class="rounded-2xl overflow-hidden bg-[#0B1120]/90 border border-[#F97316]/60 flex flex-col justify-between"
           >
             <div>
-              <div class="flex justify-between items-start mb-2">
-                <h3 class="text-sm font-bold">Standard</h3>
-                <span class="text-[#F97316] text-sm font-bold">₦12,000</span>
+              <img
+                src="../assets/pulse/standard.jpg"
+                alt="Standard pass lounge"
+                class="w-full h-32 object-cover"
+              />
+              <div class="p-6 pb-0">
+                <div class="flex justify-between items-start mb-2">
+                  <h3 class="text-sm font-bold">Standard</h3>
+                  <span class="text-[#F97316] text-sm font-bold">₦12,000</span>
+                </div>
+                <p class="text-xs text-white/80 mb-6 leading-relaxed">
+                  Entry, welcome drink, and event tote.
+                </p>
               </div>
-              <p class="text-xs text-white/80 mb-6 leading-relaxed">
-                Entry, welcome drink, and event tote.
-              </p>
             </div>
             <button
               type="button"
               onclick="selectPass('Standard — ₦12,000')"
-              class="text-left text-[11px] font-bold text-[#F97316] uppercase tracking-wider hover:underline"
+              class="text-left mx-6 mb-6 text-[11px] font-bold text-[#F97316] uppercase tracking-wider hover:underline"
             >
               Select pass →
             </button>
           </div>
 
-          <div class="panel rounded-2xl p-6 flex flex-col justify-between">
+          <div
+            class="panel rounded-2xl overflow-hidden flex flex-col justify-between"
+          >
             <div>
-              <div class="flex justify-between items-start mb-2">
-                <h3 class="text-sm font-bold">VIP</h3>
-                <span class="text-[#F97316] text-sm font-bold">₦25,000</span>
+              <img
+                src="../assets/pulse/VIP.jpg"
+                alt="VIP pass lounge"
+                class="w-full h-32 object-cover"
+              />
+              <div class="p-6 pb-0">
+                <div class="flex justify-between items-start mb-2">
+                  <h3 class="text-sm font-bold">VIP</h3>
+                  <span class="text-[#F97316] text-sm font-bold">₦25,000</span>
+                </div>
+                <p class="text-xs text-white/65 mb-6 leading-relaxed">
+                  Priority entry, bar access, and speaker lounge.
+                </p>
               </div>
-              <p class="text-xs text-white/65 mb-6 leading-relaxed">
-                Priority entry, bar access, and speaker lounge.
-              </p>
             </div>
             <button
               type="button"
               onclick="selectPass('VIP — ₦25,000')"
-              class="text-left text-[11px] font-bold text-[#F97316] uppercase tracking-wider hover:underline"
+              class="text-left mx-6 mb-6 text-[11px] font-bold text-[#F97316] uppercase tracking-wider hover:underline"
             >
               Select pass →
             </button>
